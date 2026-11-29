@@ -1,3 +1,6 @@
+# Render configuration for the SalesTrack application 
+# ADD this to the blueprint for deploying the SalesTrack application on Render
+
 databases:
   - name: salestrack-db
     plan: free
